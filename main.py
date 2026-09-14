@@ -1,3 +1,5 @@
+#install pynput library using command:  python -m pip install pynput
+
 from pynput.keyboard import Listener
 
 
